@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gradient 2026</title>
+</head>
+<body style="text-align:center; font-family:Arial; background:linear-gradient(135deg,#1f1c2c,#928dab); color:white; padding-top:100px;">
+
+    <h1>Gradient Tech Recruitment 2026</h1>
+    <h3>Think. Build. Experiment.</h3>
+
+    <form method="POST">
+        <input type="text" name="name" placeholder="Enter your name" required
+               style="padding:10px; border-radius:5px;">
+        <br><br>
+        <button type="submit"
+                style="padding:10px 20px; border:none; border-radius:20px; cursor:pointer;">
+            Generate Idea
+        </button>
+    </form>
+
+    {% if result %}
+<div style="margin-top:40px; padding:20px; background:rgba(255,255,255,0.2); border-radius:15px; display:inline-block;">
+    <h2>{{ result }}</h2>
+</div>
+{% endif %}
+
+
+</body>
+</html>
